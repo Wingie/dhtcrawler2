@@ -1,0 +1,16 @@
+[project]
+name = "dhtcrawler-mcp-server"
+version = "1.0.0"
+description = "MCP server exposing dhtcrawler2 torrent database to Claude"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "pymongo>=4.0.0",
+]
+
+[project.scripts]
+dhtcrawler-mcp = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
